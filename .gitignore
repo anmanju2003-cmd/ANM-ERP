@@ -1,0 +1,28 @@
+# Runtime logs
+*.log
+*.err.log
+
+# Local backups and database dumps
+backups/
+*.sql.bak
+*.dump
+
+# Local/runtime secrets
+*.env
+.env
+.env.*
+!*.env.example
+app/App_Data/Keys/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+
+# Build outputs if source is added later
+bin/
+obj/
+TestResults/
+*.user
+*.suo
