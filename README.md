@@ -1,5 +1,5 @@
 # ANM-ERP Demo
-
+Please go through the ANM-ERP_User_Manual - for merge.docx file for screenshots
 ANM-ERP is an ERP demo package for Indian manufacturing and trading workflows. It includes sales, purchase, inventory, production, accounting-supporting records, and India compliance-oriented fields for GST, IRN, e-way bill, and export invoice workflows.
 
 This repository currently contains a packaged demo build, database schema, and demo seed data. For a full open-source release, publish the corresponding application source code, build scripts, and dependency manifests alongside this package.
